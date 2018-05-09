@@ -1,0 +1,1 @@
+A [Solução do desafio](https://youtu.be/u00QqS-0Ug8) implementa apenas uma das formas de se resolver o problema. Apesar da solução encontrada usar retrovisores, você pode encontrar outras formas de resolver.
